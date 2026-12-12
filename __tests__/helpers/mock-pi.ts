@@ -64,6 +64,8 @@ export function createMockPi(): MockPi {
     unregisterVirtualModel: noop as any,
     registerProvider: noop as any,
     unregisterProvider: noop as any,
+    registerPendingNamespace: noop,
+    getPendingNamespaces: () => [],
     getAllTools: noop as any,
     getActiveTools: noop as any,
     setActiveTools: noop as any,
